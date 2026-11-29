@@ -8,6 +8,20 @@ The extension includes a frame-sequence editor, a separate HTTP/2 TCP/TLS transp
 
 > **Important:** H2 Frame Forge opens its own connection to the target. It does not send through Burp Repeater's normal **Send** operation and does not automatically inherit Burp's upstream proxy, interception, cookie handling, or other proxy behavior. Use the extension's **Send frames** button to transmit a sequence.
 
+## h2-frame-forge in real life:
+
+### Burpsuite custom
+
+<p align="center">
+  <img src="images/1.png" width="800">
+</p>
+
+### Burpsuite integration
+
+<p align="center">
+  <img src="images/2.png" width="800">
+</p>
+
 ## Features
 
 ### Frame crafting and transmission

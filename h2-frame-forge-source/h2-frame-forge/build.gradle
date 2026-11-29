@@ -1,0 +1,28 @@
+plugins {
+    id 'java'
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    // Burp supplies the Montoya API at runtime; do not bundle it in the extension.
+    compileOnly 'net.portswigger.burp.extensions:montoya-api:2026.7'
+}
+
+sourceCompatibility = '17'
+targetCompatibility = '17'
+
+version = '0.2.0'
+
+jar {
+    archiveFileName = 'h2-frame-forge.jar'
+    manifest {
+        attributes(
+                'Implementation-Title': 'H2 Frame Forge',
+                'Implementation-Version': project.version,
+                'Build-Jdk-Spec': '17'
+        )
+    }
+}
